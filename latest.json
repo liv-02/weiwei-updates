@@ -1,0 +1,7 @@
+{
+  "version": "1.2.0",
+  "tag": "v1.2.0",
+  "notes": "v1.2.0 终极底包：支持100KB在线热更新、阿里云专属真声、窗口顶边坐稳、系统代理兼容与Codex自动联动",
+  "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.0/patch-1.2.0.zip",
+  "publishedAt": "2026-12-17T13:17:00.638Z"
+}
