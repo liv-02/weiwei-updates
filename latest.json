@@ -1,7 +1,7 @@
 {
   "version": "1.2.1",
   "tag": "v1.2.1",
-  "notes": "v1.2.1 修复长对话朗读读到一半就结束的问题（解除260字截断、禁止118字桌面预览气泡抢断完整朗读、增加分段失败重试）",
+  "notes": "v1.2.1 修复长对话朗读中途截断问题，并优化热更新多镜像并发检测彻底消除CDN缓存延迟",
   "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.1/patch-1.2.1.zip",
-  "publishedAt": "2026-12-17T13:34:54.884Z"
+  "publishedAt": "2026-12-17T13:38:28.782Z"
 }
