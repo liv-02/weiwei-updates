@@ -1,7 +1,7 @@
 {
-  "version": "1.2.4",
-  "tag": "v1.2.4",
-  "notes": "v1.2.4 彻底解决退出Codex后仍一直卡在正在思考方案的问题（工作状态35s超时自动回落空闲、气泡12s自然收起不再重弹、补全SessionEnd退出钩子）",
-  "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.4/patch-1.2.4.zip",
-  "publishedAt": "2026-12-17T13:54:14.552Z"
+  "version": "1.2.5",
+  "tag": "v1.2.5",
+  "notes": "v1.2.5 修复维维消失后点归位到右下角不出来的问题（强制取消隐藏、退出安静模式、恢复最小化与置顶）",
+  "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.5/patch-1.2.5.zip",
+  "publishedAt": "2026-12-17T15:03:31.954Z"
 }
