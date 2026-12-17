@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "tag": "v1.2.3",
-  "notes": "v1.2.3 自动清理Codex遗留PreModelRequest钩子 + 热更新接入GitHub实时API（0秒延迟）",
-  "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.3/patch-1.2.3.zip",
-  "publishedAt": "2026-12-17T13:51:00.531Z"
+  "version": "1.2.4",
+  "tag": "v1.2.4",
+  "notes": "v1.2.4 彻底解决退出Codex后仍一直卡在正在思考方案的问题（工作状态35s超时自动回落空闲、气泡12s自然收起不再重弹、补全SessionEnd退出钩子）",
+  "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.4/patch-1.2.4.zip",
+  "publishedAt": "2026-12-17T13:54:14.552Z"
 }
