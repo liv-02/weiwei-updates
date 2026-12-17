@@ -1,7 +1,7 @@
 {
   "version": "1.2.3",
   "tag": "v1.2.3",
-  "notes": "v1.2.3 启动时自动清理旧版Codex遗留的PreModelRequest钩子，彻底解决任务结束后又播报正在思考方案的问题",
+  "notes": "v1.2.3 自动清理Codex遗留PreModelRequest钩子 + 热更新接入GitHub实时API（0秒延迟）",
   "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.3/patch-1.2.3.zip",
-  "publishedAt": "2026-12-17T13:49:00.212Z"
+  "publishedAt": "2026-12-17T13:51:00.531Z"
 }
