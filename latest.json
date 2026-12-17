@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "tag": "v1.2.2",
-  "notes": "v1.2.2 修复Codex思考完成后又重复说一次正在思考方案的问题",
-  "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.2/patch-1.2.2.zip",
-  "publishedAt": "2026-12-17T13:45:10.483Z"
+  "version": "1.2.3",
+  "tag": "v1.2.3",
+  "notes": "v1.2.3 启动时自动清理旧版Codex遗留的PreModelRequest钩子，彻底解决任务结束后又播报正在思考方案的问题",
+  "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.3/patch-1.2.3.zip",
+  "publishedAt": "2026-12-17T13:49:00.212Z"
 }
