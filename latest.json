@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "tag": "v1.2.0",
-  "notes": "v1.2.0 终极底包：支持100KB在线热更新、阿里云专属真声、窗口顶边坐稳、系统代理兼容与Codex自动联动",
-  "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.0/patch-1.2.0.zip",
-  "publishedAt": "2026-12-17T13:17:00.638Z"
+  "version": "1.2.1",
+  "tag": "v1.2.1",
+  "notes": "v1.2.1 修复长对话朗读读到一半就结束的问题（解除260字截断、禁止118字桌面预览气泡抢断完整朗读、增加分段失败重试）",
+  "patchUrl": "https://github.com/liv-02/weiwei-updates/releases/download/v1.2.1/patch-1.2.1.zip",
+  "publishedAt": "2026-12-17T13:34:54.884Z"
 }
